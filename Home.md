@@ -2,7 +2,7 @@ PromiseEverywhere is a Promise expansion library that aims to make Promises the 
 
 # To-do List
 
- - [ ] Work with CommonJS
+ - [x] Work with CommonJS
  - [ ] Accept rejections properly
  - [ ] Use generators and `yield` to allow async programming to look a little more synchronous
 
